@@ -1,0 +1,21 @@
+# Python environment & cache
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Dynamic build or data outputs
+*.log
+*.stl

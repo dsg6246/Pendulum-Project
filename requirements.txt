@@ -1,0 +1,16 @@
+# Math & Dynamics Simulation
+numpy
+scipy
+matplotlib
+
+# Reinforcement Learning & Environments
+gymnasium
+torch
+
+# Testing & Notebooks
+pytest
+jupyter
+notebook
+
+# Hardware Serial Communication
+pyserial
